@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 
+# Local Obsidian vault configuration and state
+/.obsidian/
+
 # Local secrets / env
 .env
 .env.*
